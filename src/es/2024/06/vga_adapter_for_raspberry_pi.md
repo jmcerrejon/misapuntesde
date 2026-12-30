@@ -17,6 +17,8 @@ og_image: /images/2024/06/vga-connector_01.jpg
 
 ![Photo about VGA 666 GPIO Connector](/images/2024/06/vga-connector_01.jpg "VGA 666 GPIO Connector")
 
+**ACTUALIZACIÓN:** Comparto el siguiente enlace donde puedes encontrar más información sobre el *pinout y el cableado VGA*: [bildr.org > VGA Connectors](https://bildr.org/connectors/vga/)
+
 Hace poco he obtenido un *monitor AOC modelo 7Vlr 17"* con conector VGA y quería usarlo con mi *Raspberry Pi*... La verdadera razón es que no tengo ningún portátil, PC o aparato en casa con salida VGA ahora mismo 😅.
 
 He encontrado un adaptador barato en una tienda de China (Menos de 5 euro-dólares) llamado *VGA 666* (6 bits para Rojo, 6-Verde y 6-Azul) y voy a mostraros cómo usarlo.
